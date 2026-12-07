@@ -1,6 +1,6 @@
 # Quentin Decrossac
 
-Eight years in B2B electronic security (CCTV) and EV charging, now a student at 42 Lyon (since November 2025). I build LLM tools that read technical documents, and I publish how often they get it wrong. I build with Claude Code. Every SecuExtractor figure is measured against a 50-datasheet ground truth, and its README explains how that ground truth was built.
+Eight years in B2B electronic security (CCTV) and EV charging, now a student at 42 Lyon (since November 2025). I build LLM tools that read technical documents, and I publish how often they get it wrong. I write the code with Claude Code. Every SecuExtractor figure is measured against a 50-datasheet ground truth, and its README explains how that ground truth was built.
 
 ## Tools used in these projects
 
