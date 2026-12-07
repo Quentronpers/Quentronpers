@@ -1,12 +1,12 @@
 # Quentin Decrossac
 
-Eight years in B2B electronic security (CCTV) and EV charging, now a student at 42 Lyon (since November 2025). I build LLM tools that read technical documents, and I publish how often they get it wrong.
+Eight years in B2B electronic security (CCTV) and EV charging, now a student at 42 Lyon (since November 2025). I build LLM tools that read technical documents, and I publish how often they get it wrong. I build with Claude Code. Every SecuExtractor figure is measured against a 50-datasheet ground truth, and its README explains how that ground truth was built.
 
 ## Tools used in these projects
 
 ![Python, C, Bash, Linux, Debian, Docker, Git, GitHub Actions, PyTorch](https://skillicons.dev/icons?i=python,c,bash,linux,debian,docker,git,githubactions,pytorch)
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white) ![Hugging Face Transformers](https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?logo=huggingface&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![raylib](https://img.shields.io/badge/raylib-000000?logo=raylib&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white) ![Hugging Face Transformers](https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?logo=huggingface&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![pdfplumber](https://img.shields.io/badge/pdfplumber-3776AB?logo=python&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white) ![raylib](https://img.shields.io/badge/raylib-000000?logo=raylib&logoColor=white)
 
 ## Featured
 
